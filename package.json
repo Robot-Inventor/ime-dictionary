@@ -28,7 +28,7 @@
     "@robot-inventor/oxlint-config": "^2.0.0",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "@types/node": "^26.6.4",
-    "arktype": "^2.2.7",
+    "arktype": "^3.0.0",
     "knip": "^6.39.0",
     "oxlint": "^1.86.0",
     "prettier": "^3.9.9",
