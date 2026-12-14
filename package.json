@@ -15,7 +15,7 @@
   },
   "type": "module",
   "scripts": {
-    "lint": "tsc --noEmit && knip && oxlint scripts",
+    "lint": "knip && oxlint --type-check scripts",
     "format": "oxfmt --write scripts src",
     "format:check": "oxfmt --check scripts src",
     "build": "bun scripts/build.ts",
@@ -31,7 +31,6 @@
     "arktype": "^3.0.0",
     "knip": "^6.39.0",
     "oxfmt": "^0.82.0",
-    "oxlint": "^1.86.0",
-    "typescript": "^7.0.2"
+    "oxlint": "^1.86.0"
   }
 }
