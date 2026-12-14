@@ -1,10 +1,12 @@
 {
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
     "printWidth": 120,
     "tabWidth": 4,
     "trailingComma": "none",
+    "ignorePatterns": ["scripts/dictionary.schema.json"],
     "overrides": [
         {
-            "files": "package.json",
+            "files": ["package.json"],
             "options": {
                 "tabWidth": 2
             }

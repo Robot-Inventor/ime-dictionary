@@ -1,23 +1,23 @@
 {
   "name": "ime-dictionary",
   "version": "0.5.0",
+  "private": true,
   "description": "",
   "homepage": "https://github.com/Robot-Inventor/ime-dictionary#readme",
   "bugs": {
     "url": "https://github.com/Robot-Inventor/ime-dictionary/issues"
   },
+  "license": "UNLICENSED",
+  "author": "Robot-Inventor",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Robot-Inventor/ime-dictionary.git"
   },
-  "private": true,
-  "license": "UNLICENSED",
-  "author": "Robot-Inventor",
   "type": "module",
   "scripts": {
     "lint": "tsc --noEmit && knip && oxlint scripts",
-    "format": "prettier --write scripts src",
-    "format:check": "prettier --check scripts src",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
     "build": "bun scripts/build.ts",
     "ci:version": "changeset version",
     "ci:publish": "bun run build && changeset publish"
@@ -30,8 +30,8 @@
     "@types/node": "^26.6.4",
     "arktype": "^3.0.0",
     "knip": "^6.39.0",
+    "oxfmt": "^0.82.0",
     "oxlint": "^1.86.0",
-    "prettier": "^3.9.9",
     "typescript": "^7.0.2"
   }
 }
