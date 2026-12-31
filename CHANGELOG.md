@@ -1,5 +1,11 @@
 # ime-dictionary
 
+## 0.6.0
+
+### Minor Changes
+
+- [#50](https://github.com/Robot-Inventor/ime-dictionary/pull/50) [`8fea10c`](https://github.com/Robot-Inventor/ime-dictionary/commit/8fea10c1d3e945ffe3beca3ad2ec97638eabc087) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: update `general.json`
+
 ## 0.5.0
 
 ### Minor Changes
